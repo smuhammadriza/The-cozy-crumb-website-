@@ -48,9 +48,9 @@ The image URLs are listed in `IMAGE_SOURCES.md` so you can open and check them. 
 
 ## Developed by
 Group 12  
-Sayed Muhammad Riza  
-Muhammad Daim Khalid  
-Abdullah Bin Abbas  
-Muhammad Ahsan  
+Sayed Muhammad Riza  2602984
+Muhammad Daim Khalid  2602978
+Abdullah Bin Abbas  2605298
+Muhammad Ahsan   2605256
 
 Air University Islamabad
