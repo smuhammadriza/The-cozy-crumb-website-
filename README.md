@@ -42,15 +42,22 @@ the-cozy-crumb/
 - Basic contact form validation
 
 ## Important note
-The bakery photos are connected directly to online Unsplash image URLs in the HTML files. No photo files need to be downloaded or kept inside this project folder. An internet connection is required to display the photos. If a photo link fails, the JavaScript file tries to show a backup online bakery photo.
+The bakery photos are connected directly to online Unsplash image URLs in the HTML files using pentrest app to download images . No photo files need to be downloaded or kept inside this project folder. An internet connection is required to display the photos. If a photo link fails, the JavaScript file tries to show a backup online bakery photo.
 
 The image URLs are listed in `IMAGE_SOURCES.md` so you can open and check them. These are direct image links, not links to local computer folders. The contact form is a front-end demonstration only. It validates the fields and displays a message; it does not send or store messages.
 
-## Developed by
-Group 12  
-Sayed Muhammad Riza  2602984
-Muhammad Daim Khalid  2602978
-Abdullah Bin Abbas  2605298
-Muhammad Ahsan   2605256
+## Developed by / Credit
+Developed by Sayed Muhammad Riza  26020984.
+
+Project developed for the CS-181L Application of ICT Lab course.
+
+Bootstrap framework: Bootstrap.
+
+Google Fonts: Google Fonts.
+
+Images: Add the original image source or creator credits here.
+
+
+
 
 Air University Islamabad
